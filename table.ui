@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1900</width>
+    <height>980</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color:rgb(156, 255, 128);</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QScrollArea" name="scrollArea">
+    <property name="geometry">
+     <rect>
+      <x>20</x>
+      <y>20</y>
+      <width>1571</width>
+      <height>901</height>
+     </rect>
+    </property>
+    <property name="widgetResizable">
+     <bool>true</bool>
+    </property>
+    <widget class="QWidget" name="scrollAreaWidgetContents">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>1569</width>
+       <height>899</height>
+      </rect>
+     </property>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>240</x>
+        <y>160</y>
+        <width>211</width>
+        <height>121</height>
+       </rect>
+      </property>
+      <property name="text">
+       <string>&quot;&lt;span style=\&quot;font-size:28px;font-weight:bold;\&quot;&gt;⬉&lt;/span&gt;&quot;</string>
+      </property>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>1680</x>
+      <y>100</y>
+      <width>131</width>
+      <height>131</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;span style=&quot;font-size:20px;font-weight:bold;color:#222;&quot;&gt;5.4&lt;/span&gt;
+&lt;span style=&quot;font-size:12px;font-weight:600;color:#555;&quot;&gt; m/s&lt;/span&gt;</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>1680</x>
+      <y>270</y>
+      <width>161</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">            QPushButton{
+font: 16pt &quot;Arial Narrow&quot;;
+font-weight:600;
+border:none;
+color:#0b2343;
+background-color:#b2cff4;
+border-radius:8px;
+}
+QPushButton::hover{
+background-color:#d9e9fe;
+color:black;
+
+}
+QPushButton::pressed{
+background-color:#0b2343;
+color:black;
+}
+            </string>
+    </property>
+    <property name="text">
+     <string>Next Page  ⟩</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton_2">
+    <property name="geometry">
+     <rect>
+      <x>1680</x>
+      <y>370</y>
+      <width>181</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">            QPushButton{
+font: 16pt &quot;Arial Narrow&quot;;
+font-weight:600;
+border:none;
+color:#0b2343;
+background-color:#b2cff4;
+border-radius:8px;
+}
+QPushButton::hover{
+background-color:#d9e9fe;
+color:black;
+
+}
+QPushButton::pressed{
+background-color:#0b2343;
+color:black;
+}
+            </string>
+    </property>
+    <property name="text">
+     <string>⟨  Previous day</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1090</width>
+    <height>516</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>921</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color:white;
+border-radius:10px;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>10</y>
+      <width>681</width>
+      <height>151</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;!-- ===== Headline ===== --&gt;
+&lt;div style=&quot;max-width:300px;
+            font-family:Arial;
+            font-size:20px;
+            font-weight:600;
+            margin-bottom:4px;&quot;&gt;
+    &lt;a href=&quot;https://www.indiatvnews.com/uttar-pradesh/aligarh-woman-in-relationship-with-brother-in-law-plots-husband-s-murder-both-arrested-within-24-hours-2025-06-21-995646&quot;
+       style=&quot;color:#1a73e8;
+              text-decoration:none;&quot;&gt;
+        Aligarh woman, in relationship with brother-in-law, plots husband's murder; both arrested within 24 hours
+    &lt;/a&gt;
+&lt;/div&gt;
+
+&lt;!-- ===== News Outlet + Time ===== --&gt;
+&lt;div style=&quot;max-width:300px;
+            font-family:Arial;
+            font-size:13px;
+            margin-bottom:6px;&quot;&gt;
+    &lt;span style=&quot;color:#1a73e8;&quot;&gt;
+        India TV
+    &lt;/span&gt;
+    &lt;span style=&quot;color:#5f6368;&quot;&gt;
+        &amp;nbsp;•&amp;nbsp;201 days ago
+    &lt;/span&gt;
+&lt;/div&gt;
+
+&lt;!-- ===== News Description ===== --&gt;
+&lt;div style=&quot;max-width:300px;
+            font-family:Arial;
+            font-size:14px;
+            color:#3c4043;&quot;&gt;
+    In a chilling case of betrayal and murder, a woman in Nagla Himachal village of Aligarh allegedly conspired with her lover—her husband's cousin and brother-in-law—to kill her husband. The incident took place on the night of June 17, police said on Sunday.
+&lt;/div&gt;
+</string>
+    </property>
+    <property name="textFormat">
+     <enum>Qt::RichText</enum>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+    <property name="openExternalLinks">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>713</x>
+      <y>10</y>
+      <width>195</width>
+      <height>159</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color:rgb(226, 247, 255);
+border-radius:8px;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="news_image">
+    <property name="geometry">
+     <rect>
+      <x>761</x>
+      <y>33</y>
+      <width>100</width>
+      <height>100</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-radius:8px;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>news_default.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

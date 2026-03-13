@@ -1,0 +1,1507 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1920</width>
+    <height>1010</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: qlineargradient(
+    x1:0, y1:0, x2:0, y2:1,
+    stop:0   #edf5ff,
+    stop:1   #eef6ff
+);
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QScrollArea" name="scrollArea">
+    <property name="geometry">
+     <rect>
+      <x>2</x>
+      <y>2</y>
+      <width>1901</width>
+      <height>1004</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="verticalScrollBarPolicy">
+     <enum>Qt::ScrollBarAlwaysOff</enum>
+    </property>
+    <property name="horizontalScrollBarPolicy">
+     <enum>Qt::ScrollBarAlwaysOff</enum>
+    </property>
+    <property name="widgetResizable">
+     <bool>true</bool>
+    </property>
+    <widget class="QWidget" name="scrollAreaWidgetContents">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>1899</width>
+       <height>1002</height>
+      </rect>
+     </property>
+     <widget class="QLabel" name="label">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>12</y>
+        <width>50</width>
+        <height>50</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background:transparent;</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>ico.png</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_2">
+      <property name="geometry">
+       <rect>
+        <x>360</x>
+        <y>23</y>
+        <width>441</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">color:rgb(6, 22, 41);
+font-size:14px;
+background:transparent;
+font-weight:10;
+
+    font-family: &quot;NRK Sans Variable&quot;, sans-serif;</string>
+      </property>
+      <property name="text">
+       <string>A collaboration between NRK and The Norwegian Meteorological Institute</string>
+      </property>
+     </widget>
+     <widget class="QLineEdit" name="location_input_lineEdit">
+      <property name="geometry">
+       <rect>
+        <x>1140</x>
+        <y>13</y>
+        <width>421</width>
+        <height>44</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>421</width>
+        <height>44</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QLineEdit {
+    background: #ffffff;
+    padding: 8px 8px 8px 44px;
+    font-size: 17px;
+	font-weight:450;
+    border-radius: 8px;
+    border: 2px solid rgb(68, 68, 68);
+    font-family: &quot;NRK Sans Variable&quot;, sans-serif;
+    color: #061629;
+}
+
+QLineEdit:focus {
+    border: 2px solid black;
+    padding: 7px 7px 7px 45px;
+	font-weight:500;
+}
+</string>
+      </property>
+      <property name="placeholderText">
+       <string>Search by loaction or coordinates...</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="pushButton">
+      <property name="geometry">
+       <rect>
+        <x>1570</x>
+        <y>13</y>
+        <width>111</width>
+        <height>42</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>52</width>
+        <height>42</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+
+    min-width: 52px;
+    height: 22px;
+border-radius:4px;
+
+
+    font-family: &quot;NRK Sans Variable&quot;, sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 22px;
+    color: #071629;
+    text-align: center;
+
+    background: transparent;
+    border: none;
+
+}
+
+QPushButton::hover{
+background-color:#b3cff5;
+}
+
+QPushButton:pressed {
+    background-color: #91b8f0; /* darker shade on click */
+    padding-left: 2px;          /* subtle &quot;press&quot; effect */
+    padding-top: 2px;
+}
+
+QPushButton:disabled {
+    background-color: #cccccc;
+    color: #666666;
+}</string>
+      </property>
+      <property name="text">
+       <string>Menu</string>
+      </property>
+      <property name="icon">
+       <iconset>
+        <normaloff>menu.png</normaloff>menu.png</iconset>
+      </property>
+      <property name="iconSize">
+       <size>
+        <width>35</width>
+        <height>27</height>
+       </size>
+      </property>
+      <property name="shortcut">
+       <string>Ctrl+S</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_3">
+      <property name="geometry">
+       <rect>
+        <x>1150</x>
+        <y>20</y>
+        <width>28</width>
+        <height>29</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background:transparent;</string>
+      </property>
+      <property name="text">
+       <string/>
+      </property>
+      <property name="pixmap">
+       <pixmap>magni.png</pixmap>
+      </property>
+      <property name="scaledContents">
+       <bool>true</bool>
+      </property>
+     </widget>
+     <widget class="QLabel" name="bold_city_name_label">
+      <property name="geometry">
+       <rect>
+        <x>310</x>
+        <y>70</y>
+        <width>1371</width>
+        <height>51</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">backgrund:transparent;
+</string>
+      </property>
+      <property name="text">
+       <string>&lt;p style=&quot;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    font-weight: 550;
+&quot;&gt;
+    Munsiyari
+&lt;/p&gt;</string>
+      </property>
+     </widget>
+     <widget class="QLabel" name="label_4">
+      <property name="geometry">
+       <rect>
+        <x>310</x>
+        <y>120</y>
+        <width>1371</width>
+        <height>21</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">backgrund:transparent;</string>
+      </property>
+      <property name="text">
+       <string>&lt;p style=&quot;
+    margin: 0;
+    padding: 0;
+    color: rgb(76, 90, 102);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: 450;
+&quot;&gt;
+Regional capital, Shimla district, Himachal Pradesh (India), elevation 2088 m
+&lt;/p&gt;</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="forcast_button">
+      <property name="geometry">
+       <rect>
+        <x>280</x>
+        <y>150</y>
+        <width>121</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: transparent;
+    border: none;
+
+    font-family: &quot;Arial Narrow&quot;;
+    font-size: 16pt;
+    font-weight: 400;
+
+    color: rgb(0, 0, 0);
+}
+
+
+QPushButton:hover {
+    background: transparent;
+    border: none;
+
+    color: rgb(23, 103, 206);
+}
+
+
+QPushButton:checked {
+    background: transparent;
+    border: none;
+
+    font-weight: 700;
+    color: rgb(23, 103, 206);
+}
+</string>
+      </property>
+      <property name="text">
+       <string>Forcast</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="other_conditions_button">
+      <property name="geometry">
+       <rect>
+        <x>410</x>
+        <y>150</y>
+        <width>171</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: transparent;
+    border: none;
+
+    font-family: &quot;Arial Narrow&quot;;
+    font-size: 16pt;
+    font-weight: 400;
+
+    color: rgb(0, 0, 0);
+}
+
+
+QPushButton:hover {
+    background: transparent;
+    border: none;
+
+    color: rgb(23, 103, 206);
+}
+
+
+QPushButton:checked {
+    background: transparent;
+    border: none;
+
+    font-weight: 700;
+    color: rgb(23, 103, 206);
+}
+</string>
+      </property>
+      <property name="text">
+       <string>Other conditions </string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="local_news_button">
+      <property name="geometry">
+       <rect>
+        <x>600</x>
+        <y>150</y>
+        <width>131</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: transparent;
+    border: none;
+
+    font-family: &quot;Arial Narrow&quot;;
+    font-size: 16pt;
+    font-weight: 400;
+
+    color: rgb(0, 0, 0);
+}
+
+
+QPushButton:hover {
+    background: transparent;
+    border: none;
+
+    color: rgb(23, 103, 206);
+}
+
+
+QPushButton:checked {
+    background: transparent;
+    border: none;
+
+    font-weight: 700;
+    color: rgb(23, 103, 206);
+}
+</string>
+      </property>
+      <property name="text">
+       <string>Local news</string>
+      </property>
+     </widget>
+     <widget class="QPushButton" name="details_button">
+      <property name="geometry">
+       <rect>
+        <x>730</x>
+        <y>150</y>
+        <width>131</width>
+        <height>31</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">QPushButton {
+    background: transparent;
+    border: none;
+
+    font-family: &quot;Arial Narrow&quot;;
+    font-size: 16pt;
+    font-weight: 400;
+
+    color: rgb(0, 0, 0);
+}
+
+
+QPushButton:hover {
+    background: transparent;
+    border: none;
+
+    color: rgb(23, 103, 206);
+}
+
+
+QPushButton:checked {
+    background: transparent;
+    border: none;
+
+    font-weight: 700;
+    color: rgb(23, 103, 206);
+}
+</string>
+      </property>
+      <property name="text">
+       <string>Details</string>
+      </property>
+     </widget>
+     <widget class="QScrollArea" name="forcast_scroll_area">
+      <property name="geometry">
+       <rect>
+        <x>306</x>
+        <y>180</y>
+        <width>1381</width>
+        <height>828</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border:none;</string>
+      </property>
+      <property name="verticalScrollBarPolicy">
+       <enum>Qt::ScrollBarAlwaysOff</enum>
+      </property>
+      <property name="horizontalScrollBarPolicy">
+       <enum>Qt::ScrollBarAlwaysOff</enum>
+      </property>
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="forcastScrollAreaWidgetContents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>1381</width>
+         <height>828</height>
+        </rect>
+       </property>
+       <widget class="QLabel" name="label_5">
+        <property name="geometry">
+         <rect>
+          <x>4</x>
+          <y>30</y>
+          <width>751</width>
+          <height>101</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color:white;
+border-radius:10px;</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_6">
+        <property name="geometry">
+         <rect>
+          <x>53</x>
+          <y>40</y>
+          <width>271</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background:transparent;</string>
+        </property>
+        <property name="text">
+         <string>&lt;p style=&quot;
+    margin: 0;
+    padding: 0;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 19px;
+    font-weight: 600;
+&quot;&gt;
+    Current conditions
+&lt;/p&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_7">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>40</y>
+          <width>30</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background:transparent;</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>current_time.png</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="f_current_weather_type_icon_label">
+        <property name="geometry">
+         <rect>
+          <x>35</x>
+          <y>90</y>
+          <width>70</width>
+          <height>60</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background:transparent;</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>current_weather_pictorial.png</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_9">
+        <property name="geometry">
+         <rect>
+          <x>100</x>
+          <y>97</y>
+          <width>28</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background:transparent;</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>thermometer.png</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="f_temperature_label">
+        <property name="geometry">
+         <rect>
+          <x>130</x>
+          <y>75</y>
+          <width>221</width>
+          <height>71</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background:transparent;
+color:rgb(23, 103, 206);
+font: 38pt &quot;Arial&quot;;</string>
+        </property>
+        <property name="text">
+         <string>&lt;span style=&quot;font-size:52px; color:#007BFF; font-family:'Arial Narrow'; font-weight:450;&quot;&gt;25°&lt;/span&gt;&lt;span style=&quot;font-size:20px; color:black; font-family:'Arial Narrow'; font-weight:bold; vertical-align:bottom;&quot;&gt;Feels like &lt;span style=&quot;color:#007BFF;&quot;&gt;23°&lt;/span&gt;&lt;/span&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_12">
+        <property name="geometry">
+         <rect>
+          <x>364</x>
+          <y>97</y>
+          <width>28</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background:transparent;</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>umbrella.png</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="f_rain_label">
+        <property name="geometry">
+         <rect>
+          <x>400</x>
+          <y>80</y>
+          <width>101</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background:transparent;
+color:rgb(23, 103, 206);
+font: 38pt &quot;Arial&quot;;</string>
+        </property>
+        <property name="text">
+         <string>&lt;span style=&quot;font-size:52px; color:#007BFF; font-family:'Arial Narrow'; font-weight:450;&quot;&gt;22&lt;/span&gt;&lt;span style=&quot;font-size:20px; color:#007BFF; font-family:'Arial Narrow'; font-weight:490; vertical-align:bottom;&quot;&gt; mm&lt;/span&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_14">
+        <property name="geometry">
+         <rect>
+          <x>534</x>
+          <y>99</y>
+          <width>28</width>
+          <height>30</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background:transparent;</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>wind.png</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="f_wind_label">
+        <property name="geometry">
+         <rect>
+          <x>570</x>
+          <y>80</y>
+          <width>101</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background:transparent;
+color:rgb(23, 103, 206);
+font: 38pt &quot;Arial&quot;;</string>
+        </property>
+        <property name="text">
+         <string>&lt;span style=&quot;font-size:52px; color:black; font-family:'Arial Narrow'; font-weight:450;&quot;&gt;2&lt;/span&gt;&lt;span style=&quot;font-size:20px; color:black; font-family:'Arial Narrow'; font-weight:490; vertical-align:bottom;&quot;&gt; m/s&lt;/span&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_10">
+        <property name="geometry">
+         <rect>
+          <x>530</x>
+          <y>210</y>
+          <width>351</width>
+          <height>58</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color:white;
+border:15px;</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="f_table_button">
+        <property name="geometry">
+         <rect>
+          <x>540</x>
+          <y>220</y>
+          <width>161</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+    min-width: 52px;
+    height: 22px;
+    border-radius: 4px;
+    font-family: &quot;Arial&quot;;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+    color: rgb(0, 0, 50);
+    text-align: center;
+    background: transparent;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #c8e0ff;
+}
+
+
+QPushButton:checked {
+    background-color: #91b8f0;
+    color: white;
+}
+
+
+
+QPushButton:disabled {
+    background-color: transparent;
+    color: #666666;
+}</string>
+        </property>
+        <property name="text">
+         <string>Table</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="f_graph_button">
+        <property name="geometry">
+         <rect>
+          <x>710</x>
+          <y>220</y>
+          <width>161</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+    min-width: 52px;
+    height: 22px;
+    border-radius: 4px;
+    font-family: &quot;Arial&quot;;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+    color: rgb(0, 0, 50);
+    text-align: center;
+    background: transparent;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #c8e0ff;
+}
+
+
+QPushButton:checked {
+    background-color: #91b8f0;
+    color: white;
+}
+
+
+
+QPushButton:disabled {
+    background-color: transparent;
+    color: #666666;
+}</string>
+        </property>
+        <property name="text">
+         <string>Graph</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="table_header_2">
+        <property name="geometry">
+         <rect>
+          <x>760</x>
+          <y>280</y>
+          <width>431</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color:#B0B0B0;</string>
+        </property>
+        <property name="text">
+         <string>     Temperature High/Low                       Precipitation                         Wind Speed</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="table_header_1">
+        <property name="geometry">
+         <rect>
+          <x>410</x>
+          <y>280</y>
+          <width>331</width>
+          <height>21</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color:#B0B0B0;</string>
+        </property>
+        <property name="text">
+         <string>  Night                     Morning                 Afternoon                 Evening</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_8">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>30</y>
+          <width>771</width>
+          <height>130</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color:white;
+border-radius:10px;
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>current_weather_layout.png</pixmap>
+        </property>
+       </widget>
+       <widget class="QScrollArea" name="graph_scroll_area">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>290</y>
+          <width>1381</width>
+          <height>531</height>
+         </rect>
+        </property>
+        <property name="widgetResizable">
+         <bool>true</bool>
+        </property>
+        <widget class="QWidget" name="graphScrollAreaWidgetContents">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>1381</width>
+           <height>531</height>
+          </rect>
+         </property>
+        </widget>
+       </widget>
+      </widget>
+     </widget>
+     <widget class="QScrollArea" name="details_scroll_area">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>180</y>
+        <width>1381</width>
+        <height>1800</height>
+       </rect>
+      </property>
+      <property name="minimumSize">
+       <size>
+        <width>0</width>
+        <height>0</height>
+       </size>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border:none;background:transparent;</string>
+      </property>
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="detailsScrollAreaWidgetContents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>1381</width>
+         <height>1800</height>
+        </rect>
+       </property>
+       <widget class="QLabel" name="label_11">
+        <property name="geometry">
+         <rect>
+          <x>530</x>
+          <y>30</y>
+          <width>351</width>
+          <height>58</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color:white;
+border:15px;</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="d_graph_button">
+        <property name="geometry">
+         <rect>
+          <x>710</x>
+          <y>40</y>
+          <width>161</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+    min-width: 52px;
+    height: 22px;
+    border-radius: 4px;
+    font-family: &quot;Arial&quot;;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+    color: rgb(0, 0, 50);
+    text-align: center;
+    background: transparent;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #c8e0ff;
+}
+
+
+QPushButton:checked {
+    background-color: #91b8f0;
+    color: white;
+}
+
+
+
+QPushButton:disabled {
+    background-color: transparent;
+    color: #666666;
+}</string>
+        </property>
+        <property name="text">
+         <string>Graph</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="d_table_button">
+        <property name="geometry">
+         <rect>
+          <x>540</x>
+          <y>40</y>
+          <width>161</width>
+          <height>38</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+    min-width: 52px;
+    height: 22px;
+    border-radius: 4px;
+    font-family: &quot;Arial&quot;;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+    color: rgb(0, 0, 50);
+    text-align: center;
+    background: transparent;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #c8e0ff;
+}
+
+
+QPushButton:checked {
+    background-color: #91b8f0;
+    color: white;
+}
+
+
+
+QPushButton:disabled {
+    background-color: transparent;
+    color: #666666;
+}</string>
+        </property>
+        <property name="text">
+         <string>Table</string>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+     <widget class="QScrollArea" name="local_news_scroll_area">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>180</y>
+        <width>1381</width>
+        <height>801</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">border:none;background:transparent;</string>
+      </property>
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="localNewsScrollAreaWidgetContents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>1381</width>
+         <height>801</height>
+        </rect>
+       </property>
+      </widget>
+     </widget>
+     <widget class="QScrollArea" name="other_conditions_scroll_area">
+      <property name="geometry">
+       <rect>
+        <x>300</x>
+        <y>180</y>
+        <width>1381</width>
+        <height>801</height>
+       </rect>
+      </property>
+      <property name="styleSheet">
+       <string notr="true">background:transparent; border:none;</string>
+      </property>
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="otherConditionsScrollAreaWidgetContents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>1381</width>
+         <height>801</height>
+        </rect>
+       </property>
+       <widget class="QLabel" name="label_13">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>-10</y>
+          <width>351</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>&lt;span style='font-family:Arial;font-size:23px; font-weight:700;'&gt;In the atmosphere&lt;/span&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="uv_table_label">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>10</y>
+          <width>441</width>
+          <height>441</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>uv_table.png</pixmap>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="i_uv_button">
+        <property name="geometry">
+         <rect>
+          <x>372</x>
+          <y>46</y>
+          <width>25</width>
+          <height>25</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>25</width>
+          <height>25</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+background:transparent;
+border-radius:10px;
+}
+QPushButton::hover{
+background-color:rgba(0,0,0,0.1);
+}</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_17">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>447</y>
+          <width>351</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>&lt;span style='font-family:Arial; font-size:24px; text-spacing:10px; font-weight:700;'&gt;Sun and Moon&lt;/span&gt;</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="sun_moon_label">
+        <property name="geometry">
+         <rect>
+          <x>-14</x>
+          <y>480</y>
+          <width>1311</width>
+          <height>311</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>sun_and_moon.png</pixmap>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_18">
+        <property name="geometry">
+         <rect>
+          <x>890</x>
+          <y>70</y>
+          <width>31</width>
+          <height>31</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QLabel" name="uv_label">
+        <property name="geometry">
+         <rect>
+          <x>427</x>
+          <y>20</y>
+          <width>651</width>
+          <height>401</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>about_uv.png</pixmap>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="uv_button">
+        <property name="geometry">
+         <rect>
+          <x>1040</x>
+          <y>25</y>
+          <width>28</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>28</width>
+          <height>28</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+    min-width: 28px;
+    height: 22px;
+    border-radius: 13px;
+    font-family: &quot;Arial&quot;;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+    color: rgb(0, 0, 50);
+    text-align: center;
+    background: transparent;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #c8e0ff;
+}
+
+
+QPushButton:checked {
+    background-color: #91b8f0;
+    color: white;
+}
+
+
+
+QPushButton:disabled {
+    background-color: transparent;
+    color: #666666;
+}</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>cross.png</normaloff>cross.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>20</width>
+          <height>20</height>
+         </size>
+        </property>
+       </widget>
+       <widget class="QLabel" name="sun_label">
+        <property name="geometry">
+         <rect>
+          <x>580</x>
+          <y>150</y>
+          <width>651</width>
+          <height>341</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>about_sun.png</pixmap>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="sun_button">
+        <property name="geometry">
+         <rect>
+          <x>1187</x>
+          <y>160</y>
+          <width>28</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>28</width>
+          <height>28</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+    min-width: 28px;
+    height: 22px;
+    border-radius: 13px;
+    font-family: &quot;Arial&quot;;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+    color: rgb(0, 0, 50);
+    text-align: center;
+    background: transparent;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #c8e0ff;
+}
+
+
+QPushButton:checked {
+    background-color: #91b8f0;
+    color: white;
+}
+
+
+
+QPushButton:disabled {
+    background-color: transparent;
+    color: #666666;
+}</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>cross.png</normaloff>cross.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>20</width>
+          <height>20</height>
+         </size>
+        </property>
+       </widget>
+       <widget class="QLabel" name="moon_label">
+        <property name="geometry">
+         <rect>
+          <x>630</x>
+          <y>250</y>
+          <width>651</width>
+          <height>241</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>about_moon.png</pixmap>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="moon_button">
+        <property name="geometry">
+         <rect>
+          <x>1237</x>
+          <y>260</y>
+          <width>28</width>
+          <height>28</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>28</width>
+          <height>28</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton {
+    min-width: 28px;
+    height: 22px;
+    border-radius: 13px;
+    font-family: &quot;Arial&quot;;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+    color: rgb(0, 0, 50);
+    text-align: center;
+    background: transparent;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #c8e0ff;
+}
+
+
+QPushButton:checked {
+    background-color: #91b8f0;
+    color: white;
+}
+
+
+
+QPushButton:disabled {
+    background-color: transparent;
+    color: #666666;
+}</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>cross.png</normaloff>cross.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>20</width>
+          <height>20</height>
+         </size>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="i_sun_button">
+        <property name="geometry">
+         <rect>
+          <x>593</x>
+          <y>450</y>
+          <width>25</width>
+          <height>25</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>25</width>
+          <height>25</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+background:transparent;
+border-radius:10px;
+}
+QPushButton::hover{
+background-color:rgba(0,0,0,0.1);
+}</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="i_moon_button">
+        <property name="geometry">
+         <rect>
+          <x>1240</x>
+          <y>450</y>
+          <width>25</width>
+          <height>25</height>
+         </rect>
+        </property>
+        <property name="minimumSize">
+         <size>
+          <width>25</width>
+          <height>25</height>
+         </size>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{
+background:transparent;
+border-radius:10px;
+}
+QPushButton::hover{
+background-color:rgba(0,0,0,0.1);
+}</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </widget>
+   </widget>
+   <widget class="QPushButton" name="pushButton_3">
+    <property name="geometry">
+     <rect>
+      <x>1880</x>
+      <y>910</y>
+      <width>52</width>
+      <height>28</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>52</width>
+      <height>28</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+    min-width: 52px;
+    height: 22px;
+    border-radius: 13px;
+    font-family: &quot;Arial&quot;;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 22px;
+    color: rgb(0, 0, 50);
+    text-align: center;
+    background: transparent;
+    border: none;
+}
+
+QPushButton:hover {
+    background-color: #c8e0ff;
+}
+
+
+QPushButton:checked {
+    background-color: #91b8f0;
+    color: white;
+}
+
+
+
+QPushButton:disabled {
+    background-color: transparent;
+    color: #666666;
+}</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="icon">
+     <iconset>
+      <normaloff>cross.png</normaloff>cross.png</iconset>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

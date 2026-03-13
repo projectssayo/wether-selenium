@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1920</width>
+    <height>1010</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: qlineargradient(
+    x1:0, y1:0, x2:0, y2:1,
+    stop:0   #edf5ff,
+    stop:1   #eef6ff
+);
+</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="logo_label">
+    <property name="geometry">
+     <rect>
+      <x>721</x>
+      <y>150</y>
+      <width>521</width>
+      <height>192</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background:transparent;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>ico_192x192.png</pixmap>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="pushButton">
+    <property name="geometry">
+     <rect>
+      <x>1160</x>
+      <y>375</y>
+      <width>82</width>
+      <height>42</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>52</width>
+      <height>42</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QPushButton {
+
+    min-width: 52px;
+    height: 22px;
+border-radius:4px;
+
+
+    font-family: &quot;NRK Sans Variable&quot;, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 22px;
+    color: #082b7a;
+    text-align: center;
+
+    background: #b3cff5;
+    border: none;
+
+}
+
+QPushButton::hover{
+background-color:#c8e0ff;
+}
+
+QPushButton:pressed {
+    background-color: #91b8f0; 
+    padding-left: 2px;          
+    padding-top: 2px;
+}
+
+QPushButton:disabled {
+    background-color: #cccccc;
+    color: #666666;
+}</string>
+    </property>
+    <property name="text">
+     <string>Search</string>
+    </property>
+    <property name="shortcut">
+     <string>Ctrl+S</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="blue_border_label">
+    <property name="geometry">
+     <rect>
+      <x>717</x>
+      <y>366</y>
+      <width>428</width>
+      <height>57</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>428</width>
+      <height>57</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background:transparent;
+    border: 2px solid #1a73e8;
+border-radius:11px;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="location_input_lineEdit">
+    <property name="geometry">
+     <rect>
+      <x>720</x>
+      <y>370</y>
+      <width>421</width>
+      <height>49</height>
+     </rect>
+    </property>
+    <property name="minimumSize">
+     <size>
+      <width>421</width>
+      <height>49</height>
+     </size>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">QLineEdit {
+    background: #ffffff;
+    padding: 8px 8px 8px 44px;
+    font-size: 17px;
+	font-weight:450;
+    border-radius: 8px;
+    border: 2px solid rgb(68, 68, 68);
+    font-family: &quot;NRK Sans Variable&quot;, sans-serif;
+    color: #061629;
+}
+
+QLineEdit:focus {
+    border: 2px solid black;
+    padding: 7px 7px 7px 45px;
+	font-weight:500;
+}
+</string>
+    </property>
+    <property name="placeholderText">
+     <string>Search for loaction...</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>731</x>
+      <y>379</y>
+      <width>29</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background:transparent;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>magni.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

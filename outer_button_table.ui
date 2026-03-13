@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1259</width>
+    <height>520</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>331</x>
+      <y>163</y>
+      <width>196</width>
+      <height>29</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>
+&lt;span style=&quot;
+    font-size:24px; 
+    font-family:'Arial Narrow'; 
+    font-weight:500; 
+    color:#000000;&quot;&gt;
+Wednesday 26 Jan.
+&lt;/span&gt;
+</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>940</x>
+      <y>163</y>
+      <width>151</width>
+      <height>33</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;span style=&quot;
+    font-family:'Arial Narrow', 'Segoe UI', sans-serif;
+    display:inline-block;
+    line-height:36px;
+    vertical-align:middle;
+&quot;&gt;
+    &lt;span style=&quot;
+        font-size:29px;
+        font-weight:500;
+        color:rgb(178,16,2);
+        line-height:36px;
+        vertical-align:middle;
+    &quot;&gt;
+        10°
+    &lt;/span&gt;
+    &lt;span style=&quot;
+        font-size:29px;
+        font-weight:500;
+        color:rgb(128,128,128);
+        line-height:36px;
+        vertical-align:middle;
+        margin:0 4px;
+    &quot;&gt;
+        / 
+    &lt;/span&gt;
+    &lt;span style=&quot;
+        font-size:29px;
+        font-weight:500;
+        color:rgb(23,103,206);
+        line-height:36px;
+        vertical-align:middle;
+    &quot;&gt;
+        -4°
+    &lt;/span&gt;
+&lt;/span&gt;
+</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignVCenter</set>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_6">
+    <property name="geometry">
+     <rect>
+      <x>1110</x>
+      <y>163</y>
+      <width>131</width>
+      <height>33</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;span style=&quot;
+    font-family:'Arial Narrow', 'Segoe UI', sans-serif;
+    display:inline-block;
+    line-height:36px;
+    vertical-align:middle;
+&quot;&gt;
+    &lt;span style=&quot;
+        font-size:29px;
+        font-weight:500;
+        color:rgb(23,103,206);
+        line-height:36px;
+        vertical-align:middle;
+    &quot;&gt;
+        0.2
+    &lt;/span&gt;
+    &lt;span style=&quot;
+        font-size:18px;
+        font-weight:500;
+        color:rgb(23,103,206);
+        line-height:36px;
+        vertical-align:middle;
+        margin-left:2px;
+    &quot;&gt;
+        mm
+    &lt;/span&gt;
+&lt;/span&gt;
+</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>1250</x>
+      <y>163</y>
+      <width>111</width>
+      <height>33</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;span style=&quot;
+    font-family:'Arial Narrow', 'Segoe UI', sans-serif;
+    display:inline-block;
+    line-height:36px;
+    vertical-align:middle;
+&quot;&gt;
+    &lt;span style=&quot;
+        font-size:29px;
+        font-weight:500;
+        color:#000000;
+        line-height:36px;
+        vertical-align:middle;
+    &quot;&gt;
+        2
+    &lt;/span&gt;
+    &lt;span style=&quot;
+        font-size:18px;
+        font-weight:500;
+        color:#000000;
+        line-height:36px;
+        vertical-align:middle;
+        margin-left:2px;
+    &quot;&gt;
+        m/s
+    &lt;/span&gt;
+&lt;/span&gt;
+</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>270</x>
+      <y>140</y>
+      <width>1100</width>
+      <height>75</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color:white;border-radius:8px; border:1px solid black;</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>550</x>
+      <y>151</y>
+      <width>335</width>
+      <height>55</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>4.png</pixmap>
+    </property>
+   </widget>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
